@@ -1,0 +1,6 @@
+# Mes secrets
+.env
+
+# Mes bases de données privées
+*.db
+*.csv
