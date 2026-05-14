@@ -1,7 +1,9 @@
 import requests
 
-# Ton Token d'accès secret
-TOKEN = "8855097617:AAEZ1YduX4kHP4Sm8j6mfaFIF3A13DULsvM"
+import os
+from dotenv import load_dotenv
+load_dotenv()
+TOKEN = os.getenv("TELEGRAM_TOKEN")
 
 def obtenir_chat_id():
     print("🔍 Recherche de ton téléphone sur le réseau Telegram...")
